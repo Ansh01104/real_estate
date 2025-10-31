@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real Estate Price Prediction</title>
+  <link rel="stylesheet" href="app.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="app.js"></script>
+
+</head>
+<body>
+  <div class="container">
+    <h1>🏠 Real Estate Price Predictor</h1>
+    <form>
+      <div class="input-group">
+        <label for="sqft">Area (Square Feet)</label>
+        <input type="number" id="sqft" placeholder="Enter area in sqft">
+      </div>
+
+      <div class="input-group">
+        <label for="bhk">BHK</label>
+        <input type="number" id="bhk" placeholder="Enter number of bedrooms">
+      </div>
+
+      <div class="input-group">
+        <label for="bath">Bathrooms</label>
+        <input type="number" id="bath" placeholder="Enter number of bathrooms">
+      </div>
+
+      <div class="input-group">
+        <label for="location">Location</label>
+        <select id="location" >
+          <option value="" disabled selected>Select location</option>
+        </select>
+      </div>
+
+      <button type="button" onClick="onClickedEstimatePrice()" class="btn">Estimate Price</button>
+    </form>
+
+    <div class="result">
+      <h2>Estimated Price: <span id="price">--</span></h2>
+    </div>
+  </div>
+</body>
+</html>
